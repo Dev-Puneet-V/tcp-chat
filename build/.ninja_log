@@ -1,0 +1,5 @@
+# ninja log v7
+14	9411	7907454408952373	CMakeFiles/client.dir/src/client.cpp.obj	2f9817e2d01b72c7
+9418	9731	7907454502983867	client.exe	3ce14de9d7d56722
+6	9971	7907454408864742	CMakeFiles/server.dir/src/server.cpp.obj	8b36437c8587dca
+9971	10123	7907454508515579	server.exe	f0f8eead6e15e5e1
