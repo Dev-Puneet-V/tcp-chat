@@ -11,7 +11,7 @@
 # =============================================================================
 
 # =============================================================================
-# Project: tcp-chat
+# Project: test-build
 # Configurations: 
 # =============================================================================
 
@@ -36,80 +36,37 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = C$:/Users/Puneet/Desktop/projects/network/tcp-chat/build/
 # =============================================================================
-# Object build statements for EXECUTABLE target server
+# Object build statements for EXECUTABLE target hello
 
 
 #############################################
-# Order-only phony target for server
+# Order-only phony target for hello
 
-build cmake_object_order_depends_target_server: phony || .
+build cmake_object_order_depends_target_hello: phony || .
 
-build CMakeFiles/server.dir/src/server.cpp.obj: CXX_COMPILER__server_unscanned_ C$:/Users/Puneet/Desktop/projects/network/tcp-chat/src/server.cpp || cmake_object_order_depends_target_server
-  DEP_FILE = CMakeFiles\server.dir\src\server.cpp.obj.d
-  FLAGS = -std=gnu++17
-  INCLUDES = -IC:/Users/Puneet/Desktop/projects/network/tcp-chat/include
-  OBJECT_DIR = CMakeFiles\server.dir
-  OBJECT_FILE_DIR = CMakeFiles\server.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
-  TARGET_PDB = server.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\server.dir
+build CMakeFiles/hello.dir/hello.cpp.obj: CXX_COMPILER__hello_unscanned_ C$:/Users/Puneet/Desktop/projects/network/tcp-chat/hello.cpp || cmake_object_order_depends_target_hello
+  DEP_FILE = CMakeFiles\hello.dir\hello.cpp.obj.d
+  OBJECT_DIR = CMakeFiles\hello.dir
+  OBJECT_FILE_DIR = CMakeFiles\hello.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\hello.dir
 
 
 # =============================================================================
-# Link build statements for EXECUTABLE target server
+# Link build statements for EXECUTABLE target hello
 
 
 #############################################
-# Link the executable server.exe
+# Link the executable hello.exe
 
-build server.exe: CXX_EXECUTABLE_LINKER__server_ CMakeFiles/server.dir/src/server.cpp.obj
-  LINK_LIBRARIES = -lws2_32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\server.dir
+build hello.exe: CXX_EXECUTABLE_LINKER__hello_ CMakeFiles/hello.dir/hello.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\hello.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\server.dir\
-  TARGET_FILE = server.exe
-  TARGET_IMPLIB = libserver.dll.a
-  TARGET_PDB = server.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\server.dir
-
-# =============================================================================
-# Object build statements for EXECUTABLE target client
-
-
-#############################################
-# Order-only phony target for client
-
-build cmake_object_order_depends_target_client: phony || .
-
-build CMakeFiles/client.dir/src/client.cpp.obj: CXX_COMPILER__client_unscanned_ C$:/Users/Puneet/Desktop/projects/network/tcp-chat/src/client.cpp || cmake_object_order_depends_target_client
-  DEP_FILE = CMakeFiles\client.dir\src\client.cpp.obj.d
-  FLAGS = -std=gnu++17
-  INCLUDES = -IC:/Users/Puneet/Desktop/projects/network/tcp-chat/include
-  OBJECT_DIR = CMakeFiles\client.dir
-  OBJECT_FILE_DIR = CMakeFiles\client.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\client.dir\
-  TARGET_PDB = client.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\client.dir
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target client
-
-
-#############################################
-# Link the executable client.exe
-
-build client.exe: CXX_EXECUTABLE_LINKER__client_ CMakeFiles/client.dir/src/client.cpp.obj
-  LINK_LIBRARIES = -lws2_32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\client.dir
-  POST_BUILD = cd .
-  PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\client.dir\
-  TARGET_FILE = client.exe
-  TARGET_IMPLIB = libclient.dll.a
-  TARGET_PDB = client.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\client.dir
+  TARGET_FILE = hello.exe
+  TARGET_IMPLIB = libhello.dll.a
+  TARGET_PDB = hello.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\hello.dir
 
 
 #############################################
@@ -137,9 +94,7 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 # =============================================================================
 # Target aliases.
 
-build client: phony client.exe
-
-build server: phony server.exe
+build hello: phony hello.exe
 
 # =============================================================================
 # Folder targets.
@@ -149,7 +104,7 @@ build server: phony server.exe
 #############################################
 # Folder: C:/Users/Puneet/Desktop/projects/network/tcp-chat/build
 
-build all: phony server.exe client.exe
+build all: phony hello.exe
 
 # =============================================================================
 # Built-in targets
@@ -158,14 +113,14 @@ build all: phony server.exe client.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:/Users/Puneet/Desktop/projects/network/tcp-chat/build/cmake_install.cmake: RERUN_CMAKE | C$:/Users/Puneet/Desktop/projects/network/tcp-chat/CMakeLists.txt C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompiler.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCompilerIdDetection.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerSupport.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeNinjaFindMake.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseLibraryArchitecture.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCCompiler.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystem.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCompilerCommon.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestRCCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/FeatureTesting.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Determine-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.1/CMakeCXXCompiler.cmake CMakeFiles/4.2.1/CMakeRCCompiler.cmake CMakeFiles/4.2.1/CMakeSystem.cmake
+build build.ninja C$:/Users/Puneet/Desktop/projects/network/tcp-chat/build/cmake_install.cmake: RERUN_CMAKE | C$:/Users/Puneet/Desktop/projects/network/tcp-chat/CMakeLists.txt C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.1/CMakeCCompiler.cmake CMakeFiles/4.2.1/CMakeCXXCompiler.cmake CMakeFiles/4.2.1/CMakeRCCompiler.cmake CMakeFiles/4.2.1/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Users/Puneet/Desktop/projects/network/tcp-chat/CMakeLists.txt C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompiler.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCompilerIdDetection.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerSupport.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeNinjaFindMake.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeParseLibraryArchitecture.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCCompiler.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystem.cmake.in C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCompilerCommon.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestRCCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/FeatureTesting.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Determine-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.1/CMakeCXXCompiler.cmake CMakeFiles/4.2.1/CMakeRCCompiler.cmake CMakeFiles/4.2.1/CMakeSystem.cmake: phony
+build C$:/Users/Puneet/Desktop/projects/network/tcp-chat/CMakeLists.txt C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-C.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.1/CMakeCCompiler.cmake CMakeFiles/4.2.1/CMakeCXXCompiler.cmake CMakeFiles/4.2.1/CMakeRCCompiler.cmake CMakeFiles/4.2.1/CMakeSystem.cmake: phony
 
 
 #############################################

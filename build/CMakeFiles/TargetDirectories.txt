@@ -1,4 +1,3 @@
-C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/server.dir
-C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/client.dir
+C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/hello.dir
 C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/edit_cache.dir
 C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/rebuild_cache.dir

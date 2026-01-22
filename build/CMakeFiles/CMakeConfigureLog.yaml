@@ -5,14 +5,14 @@ events:
     kind: "message-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       The system is: Windows - 10.0.26100 - AMD64
   -
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_MAKE_PROGRAM"
     description: "Program used to build from build.ninja files."
@@ -268,11 +268,11 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
-    variable: "CMAKE_CXX_COMPILER"
-    description: "CXX compiler"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
     settings:
       SearchFramework: "NEVER"
       SearchAppBundle: "NEVER"
@@ -282,12 +282,13 @@ events:
       CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
       CMAKE_FIND_USE_INSTALL_PREFIX: true
     names:
-      - "c++"
-      - "g++"
+      - "cc"
+      - "gcc"
       - "cl"
       - "bcc"
+      - "xlc"
       - "icx"
-      - "clang++"
+      - "clang"
     candidate_directories:
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -311,368 +312,431 @@ events:
       - "C:/Users/Puneet/AppData/Roaming/npm/"
       - "C:/Users/Puneet/mingw64/bin/"
     searched_directories:
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/c++.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/c++.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/c++"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/g++.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/g++.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/g++"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/cc.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/cc.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/cc"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/cl.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/cl.exe"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/cl"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/bcc.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/bcc.exe"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/bcc"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/xlc.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/xlc.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/xlc"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/icx.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/icx.exe"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/icx"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang++.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang++.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang++"
-      - "C:/Windows/System32/c++.com"
-      - "C:/Windows/System32/c++.exe"
-      - "C:/Windows/System32/c++"
-      - "C:/Windows/System32/g++.com"
-      - "C:/Windows/System32/g++.exe"
-      - "C:/Windows/System32/g++"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/clang"
+      - "C:/Windows/System32/cc.com"
+      - "C:/Windows/System32/cc.exe"
+      - "C:/Windows/System32/cc"
+      - "C:/Windows/System32/gcc.com"
+      - "C:/Windows/System32/gcc.exe"
+      - "C:/Windows/System32/gcc"
       - "C:/Windows/System32/cl.com"
       - "C:/Windows/System32/cl.exe"
       - "C:/Windows/System32/cl"
       - "C:/Windows/System32/bcc.com"
       - "C:/Windows/System32/bcc.exe"
       - "C:/Windows/System32/bcc"
+      - "C:/Windows/System32/xlc.com"
+      - "C:/Windows/System32/xlc.exe"
+      - "C:/Windows/System32/xlc"
       - "C:/Windows/System32/icx.com"
       - "C:/Windows/System32/icx.exe"
       - "C:/Windows/System32/icx"
-      - "C:/Windows/System32/clang++.com"
-      - "C:/Windows/System32/clang++.exe"
-      - "C:/Windows/System32/clang++"
-      - "C:/Windows/c++.com"
-      - "C:/Windows/c++.exe"
-      - "C:/Windows/c++"
-      - "C:/Windows/g++.com"
-      - "C:/Windows/g++.exe"
-      - "C:/Windows/g++"
+      - "C:/Windows/System32/clang.com"
+      - "C:/Windows/System32/clang.exe"
+      - "C:/Windows/System32/clang"
+      - "C:/Windows/cc.com"
+      - "C:/Windows/cc.exe"
+      - "C:/Windows/cc"
+      - "C:/Windows/gcc.com"
+      - "C:/Windows/gcc.exe"
+      - "C:/Windows/gcc"
       - "C:/Windows/cl.com"
       - "C:/Windows/cl.exe"
       - "C:/Windows/cl"
       - "C:/Windows/bcc.com"
       - "C:/Windows/bcc.exe"
       - "C:/Windows/bcc"
+      - "C:/Windows/xlc.com"
+      - "C:/Windows/xlc.exe"
+      - "C:/Windows/xlc"
       - "C:/Windows/icx.com"
       - "C:/Windows/icx.exe"
       - "C:/Windows/icx"
-      - "C:/Windows/clang++.com"
-      - "C:/Windows/clang++.exe"
-      - "C:/Windows/clang++"
-      - "C:/Windows/System32/wbem/c++.com"
-      - "C:/Windows/System32/wbem/c++.exe"
-      - "C:/Windows/System32/wbem/c++"
-      - "C:/Windows/System32/wbem/g++.com"
-      - "C:/Windows/System32/wbem/g++.exe"
-      - "C:/Windows/System32/wbem/g++"
+      - "C:/Windows/clang.com"
+      - "C:/Windows/clang.exe"
+      - "C:/Windows/clang"
+      - "C:/Windows/System32/wbem/cc.com"
+      - "C:/Windows/System32/wbem/cc.exe"
+      - "C:/Windows/System32/wbem/cc"
+      - "C:/Windows/System32/wbem/gcc.com"
+      - "C:/Windows/System32/wbem/gcc.exe"
+      - "C:/Windows/System32/wbem/gcc"
       - "C:/Windows/System32/wbem/cl.com"
       - "C:/Windows/System32/wbem/cl.exe"
       - "C:/Windows/System32/wbem/cl"
       - "C:/Windows/System32/wbem/bcc.com"
       - "C:/Windows/System32/wbem/bcc.exe"
       - "C:/Windows/System32/wbem/bcc"
+      - "C:/Windows/System32/wbem/xlc.com"
+      - "C:/Windows/System32/wbem/xlc.exe"
+      - "C:/Windows/System32/wbem/xlc"
       - "C:/Windows/System32/wbem/icx.com"
       - "C:/Windows/System32/wbem/icx.exe"
       - "C:/Windows/System32/wbem/icx"
-      - "C:/Windows/System32/wbem/clang++.com"
-      - "C:/Windows/System32/wbem/clang++.exe"
-      - "C:/Windows/System32/wbem/clang++"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++"
+      - "C:/Windows/System32/wbem/clang.com"
+      - "C:/Windows/System32/wbem/clang.exe"
+      - "C:/Windows/System32/wbem/clang"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.com"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.exe"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/cl"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.com"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.exe"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/xlc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/xlc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/xlc"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.com"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.exe"
       - "C:/Windows/System32/WindowsPowerShell/v1.0/icx"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++"
-      - "C:/Windows/System32/OpenSSH/c++.com"
-      - "C:/Windows/System32/OpenSSH/c++.exe"
-      - "C:/Windows/System32/OpenSSH/c++"
-      - "C:/Windows/System32/OpenSSH/g++.com"
-      - "C:/Windows/System32/OpenSSH/g++.exe"
-      - "C:/Windows/System32/OpenSSH/g++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang"
+      - "C:/Windows/System32/OpenSSH/cc.com"
+      - "C:/Windows/System32/OpenSSH/cc.exe"
+      - "C:/Windows/System32/OpenSSH/cc"
+      - "C:/Windows/System32/OpenSSH/gcc.com"
+      - "C:/Windows/System32/OpenSSH/gcc.exe"
+      - "C:/Windows/System32/OpenSSH/gcc"
       - "C:/Windows/System32/OpenSSH/cl.com"
       - "C:/Windows/System32/OpenSSH/cl.exe"
       - "C:/Windows/System32/OpenSSH/cl"
       - "C:/Windows/System32/OpenSSH/bcc.com"
       - "C:/Windows/System32/OpenSSH/bcc.exe"
       - "C:/Windows/System32/OpenSSH/bcc"
+      - "C:/Windows/System32/OpenSSH/xlc.com"
+      - "C:/Windows/System32/OpenSSH/xlc.exe"
+      - "C:/Windows/System32/OpenSSH/xlc"
       - "C:/Windows/System32/OpenSSH/icx.com"
       - "C:/Windows/System32/OpenSSH/icx.exe"
       - "C:/Windows/System32/OpenSSH/icx"
-      - "C:/Windows/System32/OpenSSH/clang++.com"
-      - "C:/Windows/System32/OpenSSH/clang++.exe"
-      - "C:/Windows/System32/OpenSSH/clang++"
-      - "C:/Program Files/Git/cmd/c++.com"
-      - "C:/Program Files/Git/cmd/c++.exe"
-      - "C:/Program Files/Git/cmd/c++"
-      - "C:/Program Files/Git/cmd/g++.com"
-      - "C:/Program Files/Git/cmd/g++.exe"
-      - "C:/Program Files/Git/cmd/g++"
+      - "C:/Windows/System32/OpenSSH/clang.com"
+      - "C:/Windows/System32/OpenSSH/clang.exe"
+      - "C:/Windows/System32/OpenSSH/clang"
+      - "C:/Program Files/Git/cmd/cc.com"
+      - "C:/Program Files/Git/cmd/cc.exe"
+      - "C:/Program Files/Git/cmd/cc"
+      - "C:/Program Files/Git/cmd/gcc.com"
+      - "C:/Program Files/Git/cmd/gcc.exe"
+      - "C:/Program Files/Git/cmd/gcc"
       - "C:/Program Files/Git/cmd/cl.com"
       - "C:/Program Files/Git/cmd/cl.exe"
       - "C:/Program Files/Git/cmd/cl"
       - "C:/Program Files/Git/cmd/bcc.com"
       - "C:/Program Files/Git/cmd/bcc.exe"
       - "C:/Program Files/Git/cmd/bcc"
+      - "C:/Program Files/Git/cmd/xlc.com"
+      - "C:/Program Files/Git/cmd/xlc.exe"
+      - "C:/Program Files/Git/cmd/xlc"
       - "C:/Program Files/Git/cmd/icx.com"
       - "C:/Program Files/Git/cmd/icx.exe"
       - "C:/Program Files/Git/cmd/icx"
-      - "C:/Program Files/Git/cmd/clang++.com"
-      - "C:/Program Files/Git/cmd/clang++.exe"
-      - "C:/Program Files/Git/cmd/clang++"
-      - "C:/Program Files/Docker/Docker/resources/bin/c++.com"
-      - "C:/Program Files/Docker/Docker/resources/bin/c++.exe"
-      - "C:/Program Files/Docker/Docker/resources/bin/c++"
-      - "C:/Program Files/Docker/Docker/resources/bin/g++.com"
-      - "C:/Program Files/Docker/Docker/resources/bin/g++.exe"
-      - "C:/Program Files/Docker/Docker/resources/bin/g++"
+      - "C:/Program Files/Git/cmd/clang.com"
+      - "C:/Program Files/Git/cmd/clang.exe"
+      - "C:/Program Files/Git/cmd/clang"
+      - "C:/Program Files/Docker/Docker/resources/bin/cc.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/cc.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/cc"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc"
       - "C:/Program Files/Docker/Docker/resources/bin/cl.com"
       - "C:/Program Files/Docker/Docker/resources/bin/cl.exe"
       - "C:/Program Files/Docker/Docker/resources/bin/cl"
       - "C:/Program Files/Docker/Docker/resources/bin/bcc.com"
       - "C:/Program Files/Docker/Docker/resources/bin/bcc.exe"
       - "C:/Program Files/Docker/Docker/resources/bin/bcc"
+      - "C:/Program Files/Docker/Docker/resources/bin/xlc.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/xlc.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/xlc"
       - "C:/Program Files/Docker/Docker/resources/bin/icx.com"
       - "C:/Program Files/Docker/Docker/resources/bin/icx.exe"
       - "C:/Program Files/Docker/Docker/resources/bin/icx"
-      - "C:/Program Files/Docker/Docker/resources/bin/clang++.com"
-      - "C:/Program Files/Docker/Docker/resources/bin/clang++.exe"
-      - "C:/Program Files/Docker/Docker/resources/bin/clang++"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/c++"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/g++"
+      - "C:/Program Files/Docker/Docker/resources/bin/clang.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/clang.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/clang"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cc"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cl.com"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/cl"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/bcc"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/xlc"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/icx.com"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/icx"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang++"
-      - "C:/ProgramData/chocolatey/bin/c++.com"
-      - "C:/ProgramData/chocolatey/bin/c++.exe"
-      - "C:/ProgramData/chocolatey/bin/c++"
-      - "C:/ProgramData/chocolatey/bin/g++.com"
-      - "C:/ProgramData/chocolatey/bin/g++.exe"
-      - "C:/ProgramData/chocolatey/bin/g++"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/clang"
+      - "C:/ProgramData/chocolatey/bin/cc.com"
+      - "C:/ProgramData/chocolatey/bin/cc.exe"
+      - "C:/ProgramData/chocolatey/bin/cc"
+      - "C:/ProgramData/chocolatey/bin/gcc.com"
+      - "C:/ProgramData/chocolatey/bin/gcc.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc"
       - "C:/ProgramData/chocolatey/bin/cl.com"
       - "C:/ProgramData/chocolatey/bin/cl.exe"
       - "C:/ProgramData/chocolatey/bin/cl"
       - "C:/ProgramData/chocolatey/bin/bcc.com"
       - "C:/ProgramData/chocolatey/bin/bcc.exe"
       - "C:/ProgramData/chocolatey/bin/bcc"
+      - "C:/ProgramData/chocolatey/bin/xlc.com"
+      - "C:/ProgramData/chocolatey/bin/xlc.exe"
+      - "C:/ProgramData/chocolatey/bin/xlc"
       - "C:/ProgramData/chocolatey/bin/icx.com"
       - "C:/ProgramData/chocolatey/bin/icx.exe"
       - "C:/ProgramData/chocolatey/bin/icx"
-      - "C:/ProgramData/chocolatey/bin/clang++.com"
-      - "C:/ProgramData/chocolatey/bin/clang++.exe"
-      - "C:/ProgramData/chocolatey/bin/clang++"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/c++"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/g++"
+      - "C:/ProgramData/chocolatey/bin/clang.com"
+      - "C:/ProgramData/chocolatey/bin/clang.exe"
+      - "C:/ProgramData/chocolatey/bin/clang"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cc"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cl.com"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/cl"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/bcc"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/xlc"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/icx.com"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/icx"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang++"
-      - "C:/Program Files/nodejs/c++.com"
-      - "C:/Program Files/nodejs/c++.exe"
-      - "C:/Program Files/nodejs/c++"
-      - "C:/Program Files/nodejs/g++.com"
-      - "C:/Program Files/nodejs/g++.exe"
-      - "C:/Program Files/nodejs/g++"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/clang"
+      - "C:/Program Files/nodejs/cc.com"
+      - "C:/Program Files/nodejs/cc.exe"
+      - "C:/Program Files/nodejs/cc"
+      - "C:/Program Files/nodejs/gcc.com"
+      - "C:/Program Files/nodejs/gcc.exe"
+      - "C:/Program Files/nodejs/gcc"
       - "C:/Program Files/nodejs/cl.com"
       - "C:/Program Files/nodejs/cl.exe"
       - "C:/Program Files/nodejs/cl"
       - "C:/Program Files/nodejs/bcc.com"
       - "C:/Program Files/nodejs/bcc.exe"
       - "C:/Program Files/nodejs/bcc"
+      - "C:/Program Files/nodejs/xlc.com"
+      - "C:/Program Files/nodejs/xlc.exe"
+      - "C:/Program Files/nodejs/xlc"
       - "C:/Program Files/nodejs/icx.com"
       - "C:/Program Files/nodejs/icx.exe"
       - "C:/Program Files/nodejs/icx"
-      - "C:/Program Files/nodejs/clang++.com"
-      - "C:/Program Files/nodejs/clang++.exe"
-      - "C:/Program Files/nodejs/clang++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/c++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/g++"
+      - "C:/Program Files/nodejs/clang.com"
+      - "C:/Program Files/nodejs/clang.exe"
+      - "C:/Program Files/nodejs/clang"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cl.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/cl"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/bcc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/xlc"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/icx.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/icx"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/c++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/g++"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/clang"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cl.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/cl"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/bcc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/xlc"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/icx.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/icx"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang++"
-      - "C:/Users/Puneet/.cargo/bin/c++.com"
-      - "C:/Users/Puneet/.cargo/bin/c++.exe"
-      - "C:/Users/Puneet/.cargo/bin/c++"
-      - "C:/Users/Puneet/.cargo/bin/g++.com"
-      - "C:/Users/Puneet/.cargo/bin/g++.exe"
-      - "C:/Users/Puneet/.cargo/bin/g++"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/clang"
+      - "C:/Users/Puneet/.cargo/bin/cc.com"
+      - "C:/Users/Puneet/.cargo/bin/cc.exe"
+      - "C:/Users/Puneet/.cargo/bin/cc"
+      - "C:/Users/Puneet/.cargo/bin/gcc.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc"
       - "C:/Users/Puneet/.cargo/bin/cl.com"
       - "C:/Users/Puneet/.cargo/bin/cl.exe"
       - "C:/Users/Puneet/.cargo/bin/cl"
       - "C:/Users/Puneet/.cargo/bin/bcc.com"
       - "C:/Users/Puneet/.cargo/bin/bcc.exe"
       - "C:/Users/Puneet/.cargo/bin/bcc"
+      - "C:/Users/Puneet/.cargo/bin/xlc.com"
+      - "C:/Users/Puneet/.cargo/bin/xlc.exe"
+      - "C:/Users/Puneet/.cargo/bin/xlc"
       - "C:/Users/Puneet/.cargo/bin/icx.com"
       - "C:/Users/Puneet/.cargo/bin/icx.exe"
       - "C:/Users/Puneet/.cargo/bin/icx"
-      - "C:/Users/Puneet/.cargo/bin/clang++.com"
-      - "C:/Users/Puneet/.cargo/bin/clang++.exe"
-      - "C:/Users/Puneet/.cargo/bin/clang++"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/c++"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/g++"
+      - "C:/Users/Puneet/.cargo/bin/clang.com"
+      - "C:/Users/Puneet/.cargo/bin/clang.exe"
+      - "C:/Users/Puneet/.cargo/bin/clang"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cc"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cl.com"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/cl"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/bcc"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/xlc"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/icx.com"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/icx"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/c++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/g++"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/clang"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cl.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/cl"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/bcc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/xlc"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/icx.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/icx"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang++"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/c++.com"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/c++.exe"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/c++"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/g++.com"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/g++.exe"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/g++"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/clang"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cc.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cc.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cc"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cl.com"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cl.exe"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/cl"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/bcc.com"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/bcc.exe"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/bcc"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/xlc.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/xlc.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/xlc"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/icx.com"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/icx.exe"
       - "C:/Program Files/MySQL/MySQL Server 9.2/bin/icx"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang++.com"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang++.exe"
-      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/c++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/c++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/c++"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/g++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/g++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/g++"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/clang"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cl.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cl.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/cl"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/bcc.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/bcc.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/bcc"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/xlc.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/xlc.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/xlc"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/icx.com"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/icx.exe"
       - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/icx"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang++.com"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang++.exe"
-      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang++"
-      - "C:/Users/Puneet/AppData/Roaming/npm/c++.com"
-      - "C:/Users/Puneet/AppData/Roaming/npm/c++.exe"
-      - "C:/Users/Puneet/AppData/Roaming/npm/c++"
-      - "C:/Users/Puneet/AppData/Roaming/npm/g++.com"
-      - "C:/Users/Puneet/AppData/Roaming/npm/g++.exe"
-      - "C:/Users/Puneet/AppData/Roaming/npm/g++"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/clang"
+      - "C:/Users/Puneet/AppData/Roaming/npm/cc.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/cc.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/cc"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc"
       - "C:/Users/Puneet/AppData/Roaming/npm/cl.com"
       - "C:/Users/Puneet/AppData/Roaming/npm/cl.exe"
       - "C:/Users/Puneet/AppData/Roaming/npm/cl"
       - "C:/Users/Puneet/AppData/Roaming/npm/bcc.com"
       - "C:/Users/Puneet/AppData/Roaming/npm/bcc.exe"
       - "C:/Users/Puneet/AppData/Roaming/npm/bcc"
+      - "C:/Users/Puneet/AppData/Roaming/npm/xlc.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/xlc.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/xlc"
       - "C:/Users/Puneet/AppData/Roaming/npm/icx.com"
       - "C:/Users/Puneet/AppData/Roaming/npm/icx.exe"
       - "C:/Users/Puneet/AppData/Roaming/npm/icx"
-      - "C:/Users/Puneet/AppData/Roaming/npm/clang++.com"
-      - "C:/Users/Puneet/AppData/Roaming/npm/clang++.exe"
-      - "C:/Users/Puneet/AppData/Roaming/npm/clang++"
-      - "C:/Users/Puneet/mingw64/bin/c++.com"
-    found: "C:/Users/Puneet/mingw64/bin/c++.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/clang.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/clang.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/clang"
+      - "C:/Users/Puneet/mingw64/bin/cc.com"
+      - "C:/Users/Puneet/mingw64/bin/cc.exe"
+      - "C:/Users/Puneet/mingw64/bin/cc"
+      - "C:/Users/Puneet/mingw64/bin/gcc.com"
+    found: "C:/Users/Puneet/mingw64/bin/gcc.exe"
     search_context:
       ENV{PATH}:
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
@@ -708,8 +772,8 @@ events:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
     mode: "file"
     variable: "src_in"
     description: "Path to a file."
@@ -722,10 +786,10 @@ events:
       CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
       CMAKE_FIND_USE_INSTALL_PREFIX: true
     names:
-      - "CMakeCXXCompilerId.cpp.in"
+      - "CMakeCCompilerId.c.in"
     candidate_directories:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/"
-    found: "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    found: "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
@@ -759,11 +823,11 @@ events:
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
     message: |
-      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: C:/Users/Puneet/mingw64/bin/c++.exe 
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/Users/Puneet/mingw64/bin/gcc.exe 
       Build flags: 
       Id flags:  
       
@@ -771,17 +835,17 @@ events:
       0
       
       
-      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.exe"
       
-      The CXX compiler identification is GNU, found in:
-        C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/4.2.1/CompilerIdCXX/a.exe
+      The C compiler identification is GNU, found in:
+        C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/4.2.1/CompilerIdC/a.exe
       
   -
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_AR"
     description: "Path to a program."
@@ -852,8 +916,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_RANLIB"
     description: "Path to a program."
@@ -924,8 +988,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_STRIP"
     description: "Path to a program."
@@ -996,8 +1060,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
     description: "Path to a program."
@@ -1068,8 +1132,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_NM"
     description: "Path to a program."
@@ -1140,8 +1204,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_OBJDUMP"
     description: "Path to a program."
@@ -1212,8 +1276,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_OBJCOPY"
     description: "Path to a program."
@@ -1284,8 +1348,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_READELF"
     description: "Path to a program."
@@ -1356,8 +1420,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_DLLTOOL"
     description: "Path to a program."
@@ -1428,8 +1492,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_ADDR2LINE"
     description: "Path to a program."
@@ -1500,8 +1564,8 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_TAPI"
     description: "Path to a program."
@@ -1634,8 +1698,668 @@ events:
     kind: "find-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/Users/Puneet/mingw64/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/"
+      - "C:/Users/Puneet/.cargo/bin/"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/Puneet/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15.2"
+      - "C:/Windows/System32/gcc-ar-15.2.com"
+      - "C:/Windows/System32/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/gcc-ar-15.2"
+      - "C:/Windows/gcc-ar-15.2.com"
+      - "C:/Windows/gcc-ar-15.2.exe"
+      - "C:/Windows/gcc-ar-15.2"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2"
+      - "C:/Program Files/Git/cmd/gcc-ar-15.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-15.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-15.2"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15.2.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15.2.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15.2"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15.2.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15.2.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15.2"
+      - "C:/Program Files/nodejs/gcc-ar-15.2.com"
+      - "C:/Program Files/nodejs/gcc-ar-15.2.exe"
+      - "C:/Program Files/nodejs/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15.2"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15.2.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15.2.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15.2"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15.2.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15.2.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15.2"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar-15"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-15"
+      - "C:/Windows/System32/gcc-ar-15.com"
+      - "C:/Windows/System32/gcc-ar-15.exe"
+      - "C:/Windows/System32/gcc-ar-15"
+      - "C:/Windows/gcc-ar-15.com"
+      - "C:/Windows/gcc-ar-15.exe"
+      - "C:/Windows/gcc-ar-15"
+      - "C:/Windows/System32/wbem/gcc-ar-15.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15"
+      - "C:/Program Files/Git/cmd/gcc-ar-15.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-15.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-15"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar-15"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar-15"
+      - "C:/Program Files/nodejs/gcc-ar-15.com"
+      - "C:/Program Files/nodejs/gcc-ar-15.exe"
+      - "C:/Program Files/nodejs/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar-15"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar-15"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar-15"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar15.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar15.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar15"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar15.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar15.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar15"
+      - "C:/Windows/System32/gcc-ar15.com"
+      - "C:/Windows/System32/gcc-ar15.exe"
+      - "C:/Windows/System32/gcc-ar15"
+      - "C:/Windows/gcc-ar15.com"
+      - "C:/Windows/gcc-ar15.exe"
+      - "C:/Windows/gcc-ar15"
+      - "C:/Windows/System32/wbem/gcc-ar15.com"
+      - "C:/Windows/System32/wbem/gcc-ar15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15"
+      - "C:/Program Files/Git/cmd/gcc-ar15.com"
+      - "C:/Program Files/Git/cmd/gcc-ar15.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar15"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar15.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar15.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ar15"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar15.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar15.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ar15"
+      - "C:/Program Files/nodejs/gcc-ar15.com"
+      - "C:/Program Files/nodejs/gcc-ar15.exe"
+      - "C:/Program Files/nodejs/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ar15"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar15.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar15.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar15.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar15.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ar15"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar15.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar15.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ar15"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ar.com"
+    found: "C:/Users/Puneet/mingw64/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "c:\\Users\\Puneet\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\Scripts\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\"
+        - "C:\\Users\\Puneet\\.cargo\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Server 9.2\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Puneet\\mingw64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/Users/Puneet/mingw64/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/"
+      - "C:/Users/Puneet/.cargo/bin/"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/Puneet/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15.2"
+      - "C:/Windows/System32/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-15.2"
+      - "C:/Windows/gcc-ranlib-15.2.com"
+      - "C:/Windows/gcc-ranlib-15.2.exe"
+      - "C:/Windows/gcc-ranlib-15.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15.2"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15.2.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15.2"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15.2.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15.2.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15.2"
+      - "C:/Program Files/nodejs/gcc-ranlib-15.2.com"
+      - "C:/Program Files/nodejs/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15.2.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15.2.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15.2.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15.2"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib-15"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-15"
+      - "C:/Windows/System32/gcc-ranlib-15.com"
+      - "C:/Windows/System32/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/gcc-ranlib-15"
+      - "C:/Windows/gcc-ranlib-15.com"
+      - "C:/Windows/gcc-ranlib-15.exe"
+      - "C:/Windows/gcc-ranlib-15"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-15"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib-15"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-15"
+      - "C:/Program Files/nodejs/gcc-ranlib-15.com"
+      - "C:/Program Files/nodejs/gcc-ranlib-15.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib-15"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib-15"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib-15"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib15.com"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib15"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib15.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib15.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib15"
+      - "C:/Windows/System32/gcc-ranlib15.com"
+      - "C:/Windows/System32/gcc-ranlib15.exe"
+      - "C:/Windows/System32/gcc-ranlib15"
+      - "C:/Windows/gcc-ranlib15.com"
+      - "C:/Windows/gcc-ranlib15.exe"
+      - "C:/Windows/gcc-ranlib15"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15"
+      - "C:/Program Files/Git/cmd/gcc-ranlib15.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib15.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib15"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib15.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib15.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/cursor/resources/app/bin/gcc-ranlib15"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib15.com"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib15.exe"
+      - "C:/ProgramData/chocolatey/bin/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib15"
+      - "C:/Program Files/nodejs/gcc-ranlib15.com"
+      - "C:/Program Files/nodejs/gcc-ranlib15.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/Scripts/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Python/Python39-32/gcc-ranlib15"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib15.com"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/.cargo/bin/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib15.com"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib15.exe"
+      - "C:/Program Files/MySQL/MySQL Server 9.2/bin/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Local/Programs/Antigravity/bin/gcc-ranlib15"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib15.com"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib15.exe"
+      - "C:/Users/Puneet/AppData/Roaming/npm/gcc-ranlib15"
+      - "C:/Users/Puneet/mingw64/bin/gcc-ranlib.com"
+    found: "C:/Users/Puneet/mingw64/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "c:\\Users\\Puneet\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\Scripts\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\"
+        - "C:\\Users\\Puneet\\.cargo\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Server 9.2\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Puneet\\mingw64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "C:/Users/Puneet/mingw64/bin/"
+    searched_directories:
+      - "C:/Users/Puneet/mingw64/bin/c++.com"
+    found: "C:/Users/Puneet/mingw64/bin/c++.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "c:\\Users\\Puneet\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\Scripts\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\"
+        - "C:\\Users\\Puneet\\.cargo\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Server 9.2\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Puneet\\mingw64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/"
+    found: "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "c:\\Users\\Puneet\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\Scripts\\"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Python\\Python39-32\\"
+        - "C:\\Users\\Puneet\\.cargo\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Server 9.2\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\Puneet\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Puneet\\mingw64\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Users/Puneet/mingw64/bin/c++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/4.2.1/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_AR"
     description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
@@ -1899,7 +2623,7 @@ events:
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_RANLIB"
     description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
@@ -2163,9 +2887,9 @@ events:
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
-      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake:48 (include)"
-      - "CMakeLists.txt:11 (project)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Platform/Windows-GNU-C.cmake:2 (__windows_compiler_gnu)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_RC_COMPILER"
     description: "RC compiler"
@@ -2211,9 +2935,9 @@ events:
       - "C:/Users/Puneet/mingw64/bin/"
       - "C:/Users/Puneet/mingw64/sbin/"
       - "C:/Users/Puneet/mingw64/"
-      - "C:/Program Files (x86)/tcp-chat/bin/"
-      - "C:/Program Files (x86)/tcp-chat/sbin/"
-      - "C:/Program Files (x86)/tcp-chat/"
+      - "C:/Program Files (x86)/test-build/bin/"
+      - "C:/Program Files (x86)/test-build/sbin/"
+      - "C:/Program Files (x86)/test-build/"
     searched_directories:
       - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.exe"
@@ -2305,23 +3029,309 @@ events:
         - "C:\\Users\\Puneet\\AppData\\Local\\Programs\\Antigravity\\bin"
         - "C:\\Users\\Puneet\\AppData\\Roaming\\npm"
         - "C:\\Users\\Puneet\\mingw64\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/tcp-chat"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/test-build"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
         - "C:/Users/Puneet/mingw64"
-        - "C:/Program Files (x86)/tcp-chat"
+        - "C:/Program Files (x86)/test-build"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-teouei"
+      binary: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-teouei"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-teouei'
+        
+        Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_e1ee9
+        [1/2] C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-w64-mingw32
+        Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/'
+         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e1ee9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccmHPHiZ.s
+        GNU C23 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) version 15.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"
+        ignoring nonexistent directory "R:/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc/include"
+        ignoring nonexistent directory "/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc/include"
+        ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"
+        ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring nonexistent directory "/mingw/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include
+        End of search list.
+        Compiler executable checksum: 87d84d620ae688b825d09302a8c52816
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/'
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccmHPHiZ.s
+        GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r5) 2.45.1
+        COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../libexec/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../lib/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe  -v -Wl,-v CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj -o cmTC_e1ee9.exe -Wl,--out-implib,libcmTC_e1ee9.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe
+        COLLECT_LTO_WRAPPER=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-w64-mingw32
+        Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) 
+        COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../libexec/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../lib/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e1ee9.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e1ee9.'
+         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cc0PEB96.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_e1ee9.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_e1ee9.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        collect2 version 15.2.0
+        C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cc0PEB96.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_e1ee9.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_e1ee9.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        GNU ld (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r5) 2.45.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e1ee9.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e1ee9.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+          add: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include]
+          add: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+          add: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
+        end of search list found
+        collapse include dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include] ==> [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        collapse include dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include] ==> [C:/Users/Puneet/mingw64/include]
+        collapse include dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed] ==> [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        collapse include dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include] ==> [C:/Users/Puneet/mingw64/x86_64-w64-mingw32/include]
+        implicit include dirs: [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include;C:/Users/Puneet/mingw64/include;C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed;C:/Users/Puneet/mingw64/x86_64-w64-mingw32/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-teouei']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_e1ee9]
+        ignore line: [[1/2] C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r5) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/']
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e1ee9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccmHPHiZ.s]
+        ignore line: [GNU C23 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r5) version 15.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"]
+        ignore line: [ignoring nonexistent directory "R:/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc/include"]
+        ignore line: [ignoring nonexistent directory "/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc/include"]
+        ignore line: [ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "C:/Users/Puneet/mingw64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "/mingw/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include]
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 87d84d620ae688b825d09302a8c52816]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/']
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccmHPHiZ.s]
+        ignore line: [GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64  built by Brecht Sanders  r5) 2.45.1]
+        ignore line: [COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../libexec/gcc/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe  -v -Wl -v CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj -o cmTC_e1ee9.exe -Wl --out-implib libcmTC_e1ee9.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\gcc.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r5) ]
+        ignore line: [COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../libexec/gcc/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e1ee9.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e1ee9.']
+        link line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cc0PEB96.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_e1ee9.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_e1ee9.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+          arg [C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll] ==> ignore
+          arg [-plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cc0PEB96.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_eh] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_eh] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_e1ee9.exe] ==> ignore
+          arg [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
+          arg [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_e1ee9.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_e1ee9.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_eh] ==> lib [gcc_eh]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_eh] ==> lib [gcc_eh]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o] ==> obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        linker tool for 'C': Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe
+        remove lib [gcc_eh]
+        remove lib [msvcrt]
+        remove lib [gcc_eh]
+        remove lib [msvcrt]
+        collapse obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> [C:/Users/Puneet/mingw64/x86_64-w64-mingw32/lib/crt2.o]
+        collapse obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
+        collapse obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o] ==> [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc] ==> [C:/Users/Puneet/mingw64/lib/gcc]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [C:/Users/Puneet/mingw64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib] ==> [C:/Users/Puneet/mingw64/lib]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib] ==> [C:/Users/Puneet/mingw64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> [C:/Users/Puneet/mingw64/lib]
+        implicit libs: [mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
+        implicit objs: [C:/Users/Puneet/mingw64/x86_64-w64-mingw32/lib/crt2.o;C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o;C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        implicit dirs: [C:/Users/Puneet/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0;C:/Users/Puneet/mingw64/lib/gcc;C:/Users/Puneet/mingw64/x86_64-w64-mingw32/lib;C:/Users/Puneet/mingw64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-v"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-V"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "--version"
+      
   -
     kind: "try_compile-v1"
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-xor68i"
-      binary: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-xor68i"
+      source: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-0pmlnr"
+      binary: "C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-0pmlnr"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2331,10 +3341,10 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-xor68i'
+        Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-0pmlnr'
         
-        Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_dbf8e
-        [1/2] C:\\Users\\Puneet\\mingw64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_7de84
+        [1/2] C:\\Users\\Puneet\\mingw64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\c++.exe
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -2343,8 +3353,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/'
-         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dbf8e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccbBTixw.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/'
+         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_7de84.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccpMghHO.s
         GNU C++17 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) version 15.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
@@ -2369,13 +3379,13 @@ events:
          C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: 94fe7d5ab71b9a7da9ab1785f32ed774
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/'
-         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccbBTixw.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/'
+         C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccpMghHO.s
         GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r5) 2.45.1
         COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../libexec/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../lib/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dbf8e.exe -Wl,--out-implib,libcmTC_dbf8e.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_7de84.exe -Wl,--out-implib,libcmTC_7de84.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\c++.exe
         COLLECT_LTO_WRAPPER=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
@@ -2387,12 +3397,12 @@ events:
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5) 
         COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../libexec/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/Puneet/mingw64/bin/../lib/gcc/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dbf8e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_dbf8e.'
-         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccTzU1AJ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_dbf8e.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dbf8e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7de84.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7de84.'
+         C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cchwp4rX.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_7de84.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_7de84.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         collect2 version 15.2.0
-        C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccTzU1AJ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_dbf8e.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dbf8e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cchwp4rX.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_7de84.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_7de84.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         GNU ld (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r5) 2.45.1
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dbf8e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_dbf8e.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7de84.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7de84.'
         
       exitCode: 0
   -
@@ -2400,7 +3410,7 @@ events:
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       Parsed CXX implicit include dir info: rv=done
         found start of include info
@@ -2428,15 +3438,15 @@ events:
     backtrace:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-xor68i']
+        ignore line: [Change Dir: 'C:/Users/Puneet/Desktop/projects/network/tcp-chat/build/CMakeFiles/CMakeScratch/TryCompile-0pmlnr']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_dbf8e]
-        ignore line: [[1/2] C:\\Users\\Puneet\\mingw64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/Users/Puneet/mingw64/bin/ninja.exe -v cmTC_7de84]
+        ignore line: [[1/2] C:\\Users\\Puneet\\mingw64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\c++.exe]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
@@ -2445,8 +3455,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r5) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/']
-        ignore line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dbf8e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccbBTixw.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/']
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_7de84.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccpMghHO.s]
         ignore line: [GNU C++17 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r5) version 15.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -2471,8 +3481,8 @@ events:
         ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 94fe7d5ab71b9a7da9ab1785f32ed774]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/']
-        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccbBTixw.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/']
+        ignore line: [ C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccpMghHO.s]
         ignore line: [GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64  built by Brecht Sanders  r5) 2.45.1]
         ignore line: [COMPILER_PATH=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
         ignore line: [C:/Users/Puneet/mingw64/bin/../libexec/gcc/]
@@ -2483,8 +3493,8 @@ events:
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dbf8e.exe -Wl --out-implib libcmTC_dbf8e.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\Puneet\\mingw64\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_7de84.exe -Wl --out-implib libcmTC_7de84.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\Users\\Puneet\\mingw64\\bin\\c++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
@@ -2503,13 +3513,13 @@ events:
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dbf8e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_dbf8e.']
-        link line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccTzU1AJ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_dbf8e.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dbf8e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7de84.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7de84.']
+        link line: [ C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cchwp4rX.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_7de84.exe C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/Users/Puneet/mingw64/bin/../lib/gcc -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_7de84.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
           arg [C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=C:/Users/Puneet/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\ccTzU1AJ.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\Puneet\\AppData\\Local\\Temp\\cchwp4rX.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -2531,7 +3541,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_dbf8e.exe] ==> ignore
+          arg [cmTC_7de84.exe] ==> ignore
           arg [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
           arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
@@ -2541,9 +3551,9 @@ events:
           arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib]
           arg [-LC:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [C:/Users/Puneet/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_dbf8e.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_7de84.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_dbf8e.dll.a] ==> ignore
+          arg [libcmTC_7de84.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -2591,7 +3601,7 @@ events:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       Running the CXX compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-v"
       
@@ -2601,7 +3611,7 @@ events:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       Running the CXX compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-V"
       
@@ -2611,7 +3621,7 @@ events:
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
       - "C:/Users/Puneet/mingw64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:11 (project)"
+      - "CMakeLists.txt:2 (project)"
     message: |
       Running the CXX compiler's linker: "Configured with: ../configure --prefix=/R/winlibs_staging_ucrt64/inst_gcc-15.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r5' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/c/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/c/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/R/winlibs_staging_ucrt64/gcc-15.2.0/build_mingw/mingw-w64 CFLAGS='-I/c/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/c/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "--version"
       
