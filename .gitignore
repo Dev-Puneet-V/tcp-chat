@@ -1,0 +1,17 @@
+# Compiled binaries
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# CMake generated files
+CMakeUserPresets.json
+
+# System files
+Thumbs.db
+.DS_Store
